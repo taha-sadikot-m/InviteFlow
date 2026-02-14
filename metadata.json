@@ -1,0 +1,7 @@
+{
+  "name": "InviteFlow AI",
+  "description": "A hyper-efficient Micro-SaaS for bulk event invitation personalization using LLM analysis and dynamic rendering.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
